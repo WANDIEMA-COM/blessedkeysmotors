@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessed Keys Motors | Premium Certified Vehicles Kenya</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#10b981', /* Premium Emerald Accent */
+                            600: '#059669',
+                            700: '#047857',
+                            900: '#064e3b',
+                        },
+                        dark: {
+                            950: '#05070c',
+                            900: '#090d16',
+                            800: '#111827',
+                            750: '#161f30',
+                            700: '#1f2937',
+                            600: '#374151',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #05070c;
+        }
+        /* Custom premium scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #05070c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #111827;
+            border-radius: 6px;
+            border: 2px solid #05070c;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+        }
+        /* Pulse neon glowing border animation */
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 15px rgba(16, 185, 129, 0.2); }
+            50% { box-shadow: 0 0 25px rgba(16, 185, 129, 0.45); }
+        }
+        .pulse-glow {
+            animation: pulseGlow 3s infinite;
+        }
+    </style>
+</head>
+<body class="text-gray-100 antialiased overflow-x-hidden pt-8">
+
+    <!-- Urgency/Information Header Bar -->
+    <div class="bg-gradient-to-r from-brand-700 to-emerald-900 text-white text-[11px] sm:text-xs font-bold py-2 px-4 text-center fixed top-0 w-full z-50 flex items-center justify-center gap-2 shadow-md">
+        <i class="fa-solid fa-fire text-amber-400 animate-bounce"></i>
+        <span>CRUISE INTO 2026: Get Instant NTSA Logbook Transfer with Blessed Keys Motors!</span>
+        <span class="hidden md:inline-block bg-dark-950/40 px-2 py-0.5 rounded text-[10px] uppercase font-semibold">Limited Time Offers</span>
+    </div>
+
+    <!-- Navigation Container -->
+    <nav class="sticky top-8 z-40 bg-dark-950/80 backdrop-blur-md border-b border-gray-800/80 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-500/10 p-2.5 rounded-xl border border-brand-500/30">
+                        <i class="fa-solid fa-key text-brand-500 text-2xl animate-spin" style="animation-duration: 4s;"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-black tracking-tight block text-white">BLESSED KEYS</span>
+                        <span class="text-[10px] text-brand-500 font-extrabold tracking-widest uppercase block -mt-1">M o t o r s</span>
+                    </div>
+                </div>
+                
+                <!-- Desktop Navigation Items -->
+                <div class="hidden lg:flex items-center gap-8 text-sm font-semibold">
+                    <a href="#about" class="text-gray-400 hover:text-brand-500 transition-colors">Our Pillars</a>
+                    <a href="#showroom" class="text-gray-400 hover:text-brand-500 transition-colors">Showroom Gallery</a>
+                    <a href="#calculator" class="text-gray-400 hover:text-brand-500 transition-colors">Budget Explorer</a>
+                    <a href="#referral" class="text-gray-400 hover:text-brand-500 transition-colors">VIP Referral Plan</a>
+                    <a href="#callback" class="text-gray-400 hover:text-brand-500 transition-colors">Callback Request</a>
+                    <a href="#contact" class="text-gray-400 hover:text-brand-500 transition-colors">Contact Office</a>
+                </div>
+
+                <!-- Call Action Button Group -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="tel:+254759500240" class="bg-dark-800 hover:bg-dark-750 text-white font-semibold px-4 py-2.5 rounded-xl border border-gray-700/80 hover:border-gray-600 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-brand-500 text-sm"></i>
+                        <span class="text-xs">Direct Hotline</span>
+                    </a>
+                    <a href="https://wa.me/254759500240" target="_blank" class="bg-brand-500 hover:bg-brand-600 text-white font-extrabold px-5 py-2.5 rounded-xl transition-all duration-300 flex items-center gap-2 shadow-lg shadow-brand-500/20 hover:shadow-brand-500/30">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span class="text-xs">Chat Sales Team</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Navigation Button -->
+                <div class="lg:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none p-2 rounded-lg bg-dark-800 border border-gray-700" aria-label="Toggle Navigation Menu">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-dark-950 border-b border-gray-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#about" class="block text-gray-300 hover:text-brand-500 py-2.5 font-medium border-b border-gray-800/50">Our Pillars</a>
+            <a href="#showroom" class="block text-gray-300 hover:text-brand-500 py-2.5 font-medium border-b border-gray-800/50">Showroom Gallery</a>
+            <a href="#calculator" class="block text-gray-300 hover:text-brand-500 py-2.5 font-medium border-b border-gray-800/50">Budget Explorer</a>
+            <a href="#referral" class="block text-gray-300 hover:text-brand-500 py-2.5 font-medium border-b border-gray-800/50">VIP Referral Plan</a>
+            <a href="#callback" class="block text-gray-300 hover:text-brand-500 py-2.5 font-medium border-b border-gray-800/50">Request Free Callback</a>
+            <a href="#contact" class="block text-gray-300 hover:text-brand-500 py-2.5 font-medium">Contact Office</a>
+            <div class="pt-3 grid grid-cols-2 gap-2">
+                <a href="tel:+254759500240" class="w-full text-center bg-dark-800 hover:bg-dark-700 text-white font-bold py-3 px-2 rounded-xl border border-gray-700 text-xs flex items-center justify-center gap-1">
+                    <i class="fa-solid fa-phone"></i> Call Direct
+                </a>
+                <a href="https://wa.me/254759500240" target="_blank" class="w-full text-center bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 px-2 rounded-xl text-xs flex items-center justify-center gap-1">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden py-12 lg:py-24 bg-gradient-to-b from-dark-950 via-dark-900 to-dark-950">
+        <!-- Abstract glowing light backdrops -->
+        <div class="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-brand-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 w-[500px] h-[500px] bg-emerald-500/5 rounded-full blur-[150px] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Brand Text Slogans -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/30 text-brand-500 text-xs sm:text-sm font-semibold tracking-wide">
+                        <i class="fa-solid fa-shield-halved animate-pulse"></i> 
+                        <span>Certified Sourcing & Transparent Payments Kenya</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6.5xl font-black tracking-tight text-white leading-[1.08]">
+                        Acquire Your Premium Car With <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-emerald-400">Absolute Security</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-gray-400 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                        At Blessed Keys Motors, we eliminate the stress of automotive acquisitions. No hidden markups, no high-pressure scripts, and no worries. Match your lifestyle with rigorous, multi-point inspected vehicles.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <a href="#showroom" class="bg-brand-500 hover:bg-brand-600 text-white font-extrabold px-8 py-4 rounded-xl text-center transition-all duration-300 shadow-xl shadow-brand-500/20 hover:shadow-brand-500/40 hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                            <i class="fa-solid fa-car-side"></i>
+                            <span>Explore Showroom Inventory</span>
+                        </a>
+                        <a href="#calculator" class="bg-dark-800 hover:bg-dark-750 text-gray-200 hover:text-white font-bold px-8 py-4 rounded-xl text-center transition-all duration-300 border border-gray-700 hover:border-gray-600 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calculator text-brand-500"></i>
+                            <span>Compute Installment Plans</span>
+                        </a>
+                    </div>
+
+                    <!-- Direct Fast Trust Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-gray-800/80 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <span class="block text-2xl sm:text-3xl font-extrabold text-white">150-Point</span>
+                            <span class="block text-[11px] text-gray-500 font-bold uppercase mt-1">Sourcing Inspection</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl sm:text-3xl font-extrabold text-white">KSh 0</span>
+                            <span class="block text-[11px] text-gray-500 font-bold uppercase mt-1">Concealed Charges</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl sm:text-3xl font-extrabold text-white">NTSA TIMS</span>
+                            <span class="block text-[11px] text-gray-500 font-bold uppercase mt-1">Secure Transfer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Premium Hero Visual Banner Card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none bg-gradient-to-tr from-dark-800 to-dark-750/70 p-6 rounded-3xl border border-gray-800/80 shadow-2xl pulse-glow">
+                        <div class="relative overflow-hidden rounded-2xl h-56 bg-dark-950 group">
+                            <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&q=80&w=600" alt="Mazda CX-5 GT Premium" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/111827/FFFFFF?text=Blessed+Keys+Premium+Showcase'">
+                            <div class="absolute top-3 left-3 bg-brand-500 text-white font-extrabold text-[10px] px-3 py-1 rounded-full uppercase tracking-wider">
+                                Featured Showcase
+                            </div>
+                        </div>
+
+                        <div class="mt-5 space-y-3">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Mazda CX-5 GT</h3>
+                                    <p class="text-xs text-gray-400">2.2L ActiveSense AWD | Year 2018 | Super Clean</p>
+                                </div>
+                                <span class="bg-brand-500/15 text-brand-500 font-extrabold px-3 py-1 rounded-lg border border-brand-500/25 text-xs uppercase">
+                                    Clean Import
+                                </span>
+                            </div>
+
+                            <div class="flex justify-between items-center pt-3 border-t border-gray-850">
+                                <div>
+                                    <span class="text-[10px] text-gray-500 block uppercase font-bold">Showroom Valuation</span>
+                                    <span class="text-2xl font-black text-white">KSh 2,850,000</span>
+                                </div>
+                                <a href="https://wa.me/254759500240?text=Hi%20Blessed%20Keys%20Motors,%20I'm%20extremely%20interested%20in%20arranging%20a%20viewing%20for%20the%20Mazda%20CX-5%20GT%20priced%20at%20KSh%202,850,000." target="_blank" class="bg-brand-500 hover:bg-brand-600 text-white font-bold px-4 py-2.5 rounded-xl transition-all flex items-center justify-center gap-2 text-sm shadow-md">
+                                    <i class="fa-brands fa-whatsapp text-base"></i>
+                                    <span>Get Deal</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Pillars of the Sourcing Philosophy Section -->
+    <section id="about" class="py-20 bg-dark-950 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 max-w-3xl mx-auto mb-16">
+                <span class="text-xs text-brand-500 font-extrabold uppercase tracking-widest block">Why Blessed Keys Motors</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                    The Sourcing Principles We Live By
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    We redefine retail vehicle standards in Kenya. No tracking compromises, no undocumented logbooks, and no predatory terms.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pillar Card 1 -->
+                <div class="bg-dark-900/40 hover:bg-dark-900 border border-gray-800/60 p-8 rounded-2xl transition-all duration-300 hover:border-brand-500/30 group">
+                    <div class="bg-brand-500/10 w-14 h-14 rounded-xl flex items-center justify-center border border-brand-500/20 group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300 text-brand-500 text-2xl mb-6">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">150-Point Road Ready Audit</h3>
+                    <p class="text-gray-400 leading-relaxed text-sm">
+                        No engine surprises or structural coverups. Our dedicated mechanics inspect everything—suspension links, cooling systems, computerized diagnostics, and brake systems before a car goes live.
+                    </p>
+                </div>
+
+                <!-- Pillar Card 2 -->
+                <div class="bg-dark-900/40 hover:bg-dark-900 border border-gray-800/60 p-8 rounded-2xl transition-all duration-300 hover:border-brand-500/30 group">
+                    <div class="bg-brand-500/10 w-14 h-14 rounded-xl flex items-center justify-center border border-brand-500/20 group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300 text-brand-500 text-2xl mb-6">
+                        <i class="fa-solid fa-file-shield"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">100% Verified Logbooks Only</h3>
+                    <p class="text-gray-400 leading-relaxed text-sm">
+                        We run total verification checks through the NTSA TIMS platform on every unit. Enjoy smooth ownership transfer without legal blocks, tracking disputes, or unverified import records.
+                    </p>
+                </div>
+
+                <!-- Pillar Card 3 -->
+                <div class="bg-dark-900/40 hover:bg-dark-900 border border-gray-800/60 p-8 rounded-2xl transition-all duration-300 hover:border-brand-500/30 group">
+                    <div class="bg-brand-500/10 w-14 h-14 rounded-xl flex items-center justify-center border border-brand-500/20 group-hover:bg-brand-500 group-hover:text-white transition-colors duration-300 text-brand-500 text-2xl mb-6">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">The Post-Sale Client Family</h3>
+                    <p class="text-gray-400 leading-relaxed text-sm">
+                        Inspired by the legendary Girard customer model, our transaction does not end when we hand you the keys. We maintain continuous post-purchase care to ensure you love your investment for years.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Active Gallery Showroom Section -->
+    <section id="showroom" class="py-20 bg-dark-900/30 border-t border-b border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col xl:flex-row justify-between items-start xl:items-end gap-6 mb-12">
+                <div class="space-y-3">
+                    <span class="text-xs text-brand-500 font-extrabold uppercase tracking-widest block">Live Stock Portfolio</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Explore Our Current Sourced Showroom</h2>
+                    <p class="text-gray-400 text-sm max-w-xl">
+                        Handpicked clean imports, mechanically superb, detailed, and ready for immediate NTSA transfer. Filter below to discover your perfect vehicle.
+                    </p>
+                </div>
+
+                <!-- Filter Navigation Buttons -->
+                <div class="flex flex-wrap gap-2" id="filter-buttons">
+                    <button class="filter-btn active bg-brand-500 text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-xl border border-brand-500 transition-all duration-300" data-filter="all">
+                        All Units
+                    </button>
+                    <button class="filter-btn bg-dark-800 hover:bg-dark-750 text-gray-300 text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-xl border border-gray-750 transition-all duration-300" data-filter="suv">
+                        SUVs & Crossovers
+                    </button>
+                    <button class="filter-btn bg-dark-800 hover:bg-dark-750 text-gray-300 text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-xl border border-gray-750 transition-all duration-300" data-filter="sedan">
+                        Luxury Sedans
+                    </button>
+                    <button class="filter-btn bg-dark-800 hover:bg-dark-750 text-gray-300 text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-xl border border-gray-750 transition-all duration-300" data-filter="compact">
+                        High Efficiency Compacts
+                    </button>
+                </div>
+            </div>
+
+            <!-- Vehicle Showroom Card Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8" id="showroom-grid">
+                
+                <!-- Vehicle Card 1 -->
+                <div class="vehicle-card bg-dark-900/50 border border-gray-800/80 rounded-2xl overflow-hidden hover:border-gray-700 transition-all duration-300 shadow-xl flex flex-col h-full" data-category="suv" data-name="Toyota Prado TX-L" data-price="6450000" data-year="2017">
+                    <div class="relative overflow-hidden h-48 bg-dark-950">
+                        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=600" alt="Toyota Prado TX-L" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/111827/FFFFFF?text=Toyota+Prado+TX-L'">
+                        <div class="absolute top-3 left-3 bg-brand-500 text-white font-extrabold text-[9px] px-3 py-1 rounded-full uppercase tracking-wider">Premium SUV</div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h3 class="text-xl font-bold text-white">Toyota Prado TX-L</h3>
+                                <span class="text-xs bg-dark-800 text-brand-500 font-bold px-2 py-1 rounded">2017</span>
+                            </div>
+                            <p class="text-xs text-gray-400 mb-4">2.7L Petrol, Luxury Leather, 7-Seater, Panoramic Roof, Clean Import</p>
+                            
+                            <div class="grid grid-cols-2 gap-y-2 gap-x-4 text-[11px] text-gray-400 bg-dark-950/60 p-3 rounded-xl border border-gray-850">
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gauge text-brand-500"></i> 64,000 km</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gas-pump text-brand-500"></i> Petrol</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gears text-brand-500"></i> Automatic</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-palette text-brand-500"></i> Pearl White</div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-gray-850 flex flex-col gap-3 mt-4">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-[9px] text-gray-500 block uppercase font-bold tracking-wider">Outright Price</span>
+                                    <span class="text-lg font-black text-brand-500">KSh 6,450,000</span>
+                                </div>
+                                <button onclick="shareVehicle('Toyota Prado TX-L (2017)', 'KSh 6,450,000', '64,000 km')" class="bg-dark-800 hover:bg-dark-750 text-gray-300 font-semibold text-xs p-2.5 rounded-xl border border-gray-700/60 hover:border-gray-650 flex items-center gap-1.5 transition-colors" title="Copy specs to share">
+                                    <i class="fa-solid fa-share-nodes text-brand-500"></i> Share
+                                </button>
+                            </div>
+                            <a href="https://wa.me/254759500240?text=Hi%20Blessed%20Keys%20Motors,%20I%20am%20inquiring%20about%20the%20Toyota%20Prado%20TX-L%20(2017)%20priced%20at%20KSh%206,450,000%20shown%20on%20your%20site." target="_blank" class="w-full bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Initiate Purchase Talk</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle Card 2 -->
+                <div class="vehicle-card bg-dark-900/50 border border-gray-800/80 rounded-2xl overflow-hidden hover:border-gray-700 transition-all duration-300 shadow-xl flex flex-col h-full" data-category="suv" data-name="Toyota Harrier" data-price="3250000" data-year="2016">
+                    <div class="relative overflow-hidden h-48 bg-dark-950">
+                        <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&q=80&w=600" alt="Toyota Harrier" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/111827/FFFFFF?text=Toyota+Harrier+Progress'">
+                        <div class="absolute top-3 left-3 bg-brand-500 text-white font-extrabold text-[9px] px-3 py-1 rounded-full uppercase tracking-wider">Aesthetic SUV</div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h3 class="text-xl font-bold text-white">Toyota Harrier</h3>
+                                <span class="text-xs bg-dark-800 text-brand-500 font-bold px-2 py-1 rounded">2016</span>
+                            </div>
+                            <p class="text-xs text-gray-400 mb-4">2.0L Elegance Premium Pack, Dual Sunroof, Power Tailgate, Hybrid</p>
+                            
+                            <div class="grid grid-cols-2 gap-y-2 gap-x-4 text-[11px] text-gray-400 bg-dark-950/60 p-3 rounded-xl border border-gray-850">
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gauge text-brand-500"></i> 79,000 km</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gas-pump text-brand-500"></i> Hybrid</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gears text-brand-500"></i> Automatic</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-palette text-brand-500"></i> Gray Metallic</div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-gray-850 flex flex-col gap-3 mt-4">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-[9px] text-gray-500 block uppercase font-bold tracking-wider">Outright Price</span>
+                                    <span class="text-lg font-black text-brand-500">KSh 3,250,000</span>
+                                </div>
+                                <button onclick="shareVehicle('Toyota Harrier (2016)', 'KSh 3,250,000', '79,000 km')" class="bg-dark-800 hover:bg-dark-750 text-gray-300 font-semibold text-xs p-2.5 rounded-xl border border-gray-700/60 hover:border-gray-650 flex items-center gap-1.5 transition-colors" title="Copy specs to share">
+                                    <i class="fa-solid fa-share-nodes text-brand-500"></i> Share
+                                </button>
+                            </div>
+                            <a href="https://wa.me/254759500240?text=Hi%20Blessed%20Keys%20Motors,%20I%20am%20inquiring%20about%20the%20Toyota%20Harrier%20(2016)%20priced%20at%20KSh%203,250,000%20shown%20on%20your%20site." target="_blank" class="w-full bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Initiate Purchase Talk</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle Card 3 -->
+                <div class="vehicle-card bg-dark-900/50 border border-gray-800/80 rounded-2xl overflow-hidden hover:border-gray-700 transition-all duration-300 shadow-xl flex flex-col h-full" data-category="sedan" data-name="Mercedes Benz C200" data-price="4600000" data-year="2018">
+                    <div class="relative overflow-hidden h-48 bg-dark-950">
+                        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=600" alt="Mercedes C200" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/111827/FFFFFF?text=Mercedes+AMG+C200'">
+                        <div class="absolute top-3 left-3 bg-brand-500 text-white font-extrabold text-[9px] px-3 py-1 rounded-full uppercase tracking-wider">Luxury Sedan</div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h3 class="text-xl font-bold text-white">Mercedes Benz C200</h3>
+                                <span class="text-xs bg-dark-800 text-brand-500 font-bold px-2 py-1 rounded">2018</span>
+                            </div>
+                            <p class="text-xs text-gray-400 mb-4">1.5L EQ Boost AMG Line, Radar Cruise, Ambient Luxury Lighting Pack</p>
+                            
+                            <div class="grid grid-cols-2 gap-y-2 gap-x-4 text-[11px] text-gray-400 bg-dark-950/60 p-3 rounded-xl border border-gray-850">
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gauge text-brand-500"></i> 49,000 km</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gas-pump text-brand-500"></i> Petrol</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gears text-brand-500"></i> 9-Speed Auto</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-palette text-brand-500"></i> Obsidian Black</div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-gray-850 flex flex-col gap-3 mt-4">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-[9px] text-gray-500 block uppercase font-bold tracking-wider">Outright Price</span>
+                                    <span class="text-lg font-black text-brand-500">KSh 4,600,000</span>
+                                </div>
+                                <button onclick="shareVehicle('Mercedes Benz C200 (2018)', 'KSh 4,600,000', '49,000 km')" class="bg-dark-800 hover:bg-dark-750 text-gray-300 font-semibold text-xs p-2.5 rounded-xl border border-gray-700/60 hover:border-gray-650 flex items-center gap-1.5 transition-colors" title="Copy specs to share">
+                                    <i class="fa-solid fa-share-nodes text-brand-500"></i> Share
+                                </button>
+                            </div>
+                            <a href="https://wa.me/254759500240?text=Hi%20Blessed%20Keys%20Motors,%20I%20am%20inquiring%20about%20the%20Mercedes%20Benz%20C200%20(2018)%20priced%20at%20KSh%204,600,000%20shown%20on%20your%20site." target="_blank" class="w-full bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Initiate Purchase Talk</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle Card 4 -->
+                <div class="vehicle-card bg-dark-900/50 border border-gray-800/80 rounded-2xl overflow-hidden hover:border-gray-700 transition-all duration-300 shadow-xl flex flex-col h-full" data-category="compact" data-name="Toyota Fielder WxB" data-price="1880000" data-year="2017">
+                    <div class="relative overflow-hidden h-48 bg-dark-950">
+                        <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=600" alt="Toyota Fielder WxB" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/111827/FFFFFF?text=Toyota+Fielder+WxB'">
+                        <div class="absolute top-3 left-3 bg-brand-500 text-white font-extrabold text-[9px] px-3 py-1 rounded-full uppercase tracking-wider">Super Saver</div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h3 class="text-xl font-bold text-white">Toyota Fielder W×B</h3>
+                                <span class="text-xs bg-dark-800 text-brand-500 font-bold px-2 py-1 rounded">2017</span>
+                            </div>
+                            <p class="text-xs text-gray-400 mb-4">1.5L Hybrid WxB Package, Premium Alloys, Projector LEDs, Lane Assist</p>
+                            
+                            <div class="grid grid-cols-2 gap-y-2 gap-x-4 text-[11px] text-gray-400 bg-dark-950/60 p-3 rounded-xl border border-gray-850">
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gauge text-brand-500"></i> 84,000 km</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gas-pump text-brand-500"></i> Petrol/Hybrid</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gears text-brand-500"></i> CVT Automatic</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-palette text-brand-500"></i> Pearl White</div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-gray-850 flex flex-col gap-3 mt-4">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-[9px] text-gray-500 block uppercase font-bold tracking-wider">Outright Price</span>
+                                    <span class="text-lg font-black text-brand-500">KSh 1,880,000</span>
+                                </div>
+                                <button onclick="shareVehicle('Toyota Fielder WxB (2017)', 'KSh 1,880,000', '84,000 km')" class="bg-dark-800 hover:bg-dark-750 text-gray-300 font-semibold text-xs p-2.5 rounded-xl border border-gray-700/60 hover:border-gray-650 flex items-center gap-1.5 transition-colors" title="Copy specs to share">
+                                    <i class="fa-solid fa-share-nodes text-brand-500"></i> Share
+                                </button>
+                            </div>
+                            <a href="https://wa.me/254759500240?text=Hi%20Blessed%20Keys%20Motors,%20I%20am%20inquiring%20about%20the%20Toyota%20Fielder%20WxB%20(2017)%20priced%20at%20KSh%201,880,000%20shown%20on%20your%20site." target="_blank" class="w-full bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Initiate Purchase Talk</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle Card 5 -->
+                <div class="vehicle-card bg-dark-900/50 border border-gray-800/80 rounded-2xl overflow-hidden hover:border-gray-700 transition-all duration-300 shadow-xl flex flex-col h-full" data-category="sedan" data-name="BMW 523d M-Sport" data-price="3950000" data-year="2017">
+                    <div class="relative overflow-hidden h-48 bg-dark-950">
+                        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=600" alt="BMW 5 Series" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/111827/FFFFFF?text=BMW+523d+M-Sport'">
+                        <div class="absolute top-3 left-3 bg-brand-500 text-white font-extrabold text-[9px] px-3 py-1 rounded-full uppercase tracking-wider">M-Sport Touring</div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h3 class="text-xl font-bold text-white">BMW 523d M-Sport</h3>
+                                <span class="text-xs bg-dark-800 text-brand-500 font-bold px-2 py-1 rounded">2017</span>
+                            </div>
+                            <p class="text-xs text-gray-400 mb-4">2.0L TwinPower Diesel, M-Sport Aerodynamics Package, HUD HUD System</p>
+                            
+                            <div class="grid grid-cols-2 gap-y-2 gap-x-4 text-[11px] text-gray-400 bg-dark-950/60 p-3 rounded-xl border border-gray-850">
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gauge text-brand-500"></i> 72,000 km</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gas-pump text-brand-500"></i> Diesel</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gears text-brand-500"></i> 8-Speed Auto</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-palette text-brand-500"></i> Alpine Blue</div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-gray-850 flex flex-col gap-3 mt-4">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-[9px] text-gray-500 block uppercase font-bold tracking-wider">Outright Price</span>
+                                    <span class="text-lg font-black text-brand-500">KSh 3,950,000</span>
+                                </div>
+                                <button onclick="shareVehicle('BMW 523d M-Sport (2017)', 'KSh 3,950,000', '72,000 km')" class="bg-dark-800 hover:bg-dark-750 text-gray-300 font-semibold text-xs p-2.5 rounded-xl border border-gray-700/60 hover:border-gray-650 flex items-center gap-1.5 transition-colors" title="Copy specs to share">
+                                    <i class="fa-solid fa-share-nodes text-brand-500"></i> Share
+                                </button>
+                            </div>
+                            <a href="https://wa.me/254759500240?text=Hi%20Blessed%20Keys%20Motors,%20I%20am%20inquiring%20about%20the%20BMW%20523d%20M-Sport%20(2017)%20priced%20at%20KSh%203,950,000%20shown%20on%20your%20site." target="_blank" class="w-full bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Initiate Purchase Talk</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vehicle Card 6 -->
+                <div class="vehicle-card bg-dark-900/50 border border-gray-800/80 rounded-2xl overflow-hidden hover:border-gray-700 transition-all duration-300 shadow-xl flex flex-col h-full" data-category="compact" data-name="Mazda Demio" data-price="1350000" data-year="2018">
+                    <div class="relative overflow-hidden h-48 bg-dark-950">
+                        <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=600" alt="Mazda Demio" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/111827/FFFFFF?text=Mazda+Demio+Touring'">
+                        <div class="absolute top-3 left-3 bg-brand-500 text-white font-extrabold text-[9px] px-3 py-1 rounded-full uppercase tracking-wider">City Hatch</div>
+                    </div>
+                    <div class="p-6 space-y-4 flex-grow flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h3 class="text-xl font-bold text-white">Mazda Demio (Mazda2)</h3>
+                                <span class="text-xs bg-dark-800 text-brand-500 font-bold px-2 py-1 rounded">2018</span>
+                            </div>
+                            <p class="text-xs text-gray-400 mb-4">1.3L SkyActiv Touring, Fuel-efficiency Master, Parking Distance Controls</p>
+                            
+                            <div class="grid grid-cols-2 gap-y-2 gap-x-4 text-[11px] text-gray-400 bg-dark-950/60 p-3 rounded-xl border border-gray-850">
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gauge text-brand-500"></i> 58,000 km</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gas-pump text-brand-500"></i> Petrol</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-gears text-brand-500"></i> Automatic</div>
+                                <div class="flex items-center gap-1.5"><i class="fa-solid fa-palette text-brand-500"></i> Sonic Silver</div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-gray-850 flex flex-col gap-3 mt-4">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-[9px] text-gray-500 block uppercase font-bold tracking-wider">Outright Price</span>
+                                    <span class="text-lg font-black text-brand-500">KSh 1,350,000</span>
+                                </div>
+                                <button onclick="shareVehicle('Mazda Demio (2018)', 'KSh 1,350,000', '58,000 km')" class="bg-dark-800 hover:bg-dark-750 text-gray-300 font-semibold text-xs p-2.5 rounded-xl border border-gray-700/60 hover:border-gray-650 flex items-center gap-1.5 transition-colors" title="Copy specs to share">
+                                    <i class="fa-solid fa-share-nodes text-brand-500"></i> Share
+                                </button>
+                            </div>
+                            <a href="https://wa.me/254759500240?text=Hi%20Blessed%20Keys%20Motors,%20I%20am%20inquiring%20about%20the%20Mazda%20Demio%20(2018)%20priced%20at%20KSh%201,350,000%20shown%20on%20your%20site." target="_blank" class="w-full bg-brand-500 hover:bg-brand-600 text-white text-xs font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Initiate Purchase Talk</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Budget Explorer Section -->
+    <section id="calculator" class="py-20 bg-dark-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs text-brand-500 font-extrabold uppercase tracking-widest block">Financial Planning Widget</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Car Affordability & Budget Planner</h2>
+                    <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                        Assess which target vehicles align perfectly with your finances in seconds. Adjust the slide controllers to formulate purchase parameters matching your preferred acquisition mode.
+                    </p>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        We collaborate with partner commercial banks to guide asset finance and run tailored, short-term installment setups built specifically for local Kenyan professionals.
+                    </p>
+
+                    <div class="bg-dark-900/40 p-5 rounded-2xl border border-gray-800/80 space-y-3">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-shield-heart text-brand-500 text-lg"></i>
+                            <span class="font-bold text-white text-sm">Automated Negotiation Builder</span>
+                        </div>
+                        <p class="text-xs text-gray-500 leading-relaxed">
+                            Once your parameters are calculated, simply trigger the "Reserve Units Match" button. This dynamically customizes an instant dispatch text right to our WhatsApp with your exact variables.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Calculator Container Widget UI -->
+                <div class="lg:col-span-6">
+                    <div class="bg-gradient-to-tr from-dark-900 to-dark-800 p-8 rounded-3xl border border-gray-800/80 shadow-2xl space-y-6 relative overflow-hidden">
+                        
+                        <!-- Small decorative colored element -->
+                        <div class="absolute -right-20 -bottom-20 w-48 h-48 bg-brand-500/5 rounded-full blur-3xl pointer-events-none"></div>
+
+                        <!-- Target Price Range Selector -->
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center text-sm font-semibold">
+                                <span class="text-gray-300">Target Vehicle Price</span>
+                                <span id="budgetVal" class="text-brand-500 font-bold text-lg">KSh 2,500,000</span>
+                            </div>
+                            <input type="range" id="carPriceRange" min="800000" max="8000000" step="100000" value="2500000" class="w-full h-2 bg-dark-950 rounded-lg appearance-none cursor-pointer accent-brand-500">
+                            <div class="flex justify-between text-[11px] text-gray-500 font-bold">
+                                <span>KSh 800K</span>
+                                <span>KSh 4.4M</span>
+                                <span>KSh 8.0M</span>
+                            </div>
+                        </div>
+
+                        <!-- Payment Category Toggle Mode -->
+                        <div class="space-y-2">
+                            <label class="block text-xs sm:text-sm font-semibold text-gray-300">Preferred Settle Model</label>
+                            <div class="grid grid-cols-2 gap-3">
+                                <button type="button" id="payModeCash" class="pay-mode-btn bg-brand-500 text-white font-bold py-3 px-4 rounded-xl border border-brand-500 text-xs sm:text-sm transition-all duration-300">
+                                    <i class="fa-solid fa-wallet mr-1.5"></i> Outright Cash
+                                </button>
+                                <button type="button" id="payModeInstall" class="pay-mode-btn bg-dark-950 hover:bg-dark-900 text-gray-300 font-bold py-3 px-4 rounded-xl border border-gray-800/80 hover:border-gray-750 text-xs sm:text-sm transition-all duration-300">
+                                    <i class="fa-solid fa-calendar-days mr-1.5"></i> Installment Settle
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Installment Dynamic Parameters Input -->
+                        <div id="installmentContainer" class="space-y-4 hidden border-t border-gray-800/80 pt-4">
+                            <div class="space-y-2">
+                                <div class="flex justify-between items-center text-sm font-semibold">
+                                    <span class="text-gray-300">Initial Downpayment Deposit</span>
+                                    <span id="depositVal" class="text-brand-500 font-bold">KSh 1,000,000</span>
+                                </div>
+                                <input type="range" id="depositRange" min="300000" max="4000000" step="50000" value="1000000" class="w-full h-2 bg-dark-950 rounded-lg appearance-none cursor-pointer accent-brand-500">
+                                <div class="flex justify-between text-[11px] text-gray-500 font-bold">
+                                    <span>Min: KSh 300K</span>
+                                    <span id="maxDepositText">Max Limit</span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2">
+                                <label class="block text-xs sm:text-sm font-semibold text-gray-300">Target Installment Schedule</label>
+                                <select id="installmentMonths" class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500 font-medium">
+                                    <option value="6">6 Months Settle Period</option>
+                                    <option value="12" selected>12 Months Settle Period</option>
+                                    <option value="18">18 Months Settle Period</option>
+                                    <option value="24">24 Months Settle Period</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Real-time Mathematical Summary Dashboard Card -->
+                        <div class="bg-dark-950/90 border border-gray-800 p-6 rounded-2xl text-center space-y-2">
+                            <span id="tierBadge" class="inline-block bg-brand-500/10 text-brand-500 font-extrabold text-[10px] px-3 py-1 rounded-full uppercase tracking-wider">
+                                Mid-Range SUV / Executive
+                            </span>
+                            <div class="text-xs text-gray-500 font-bold uppercase tracking-widest mt-2" id="calcSummaryLabel">Estimated Cash Total</div>
+                            <div class="text-2xl sm:text-3xl font-black text-white animate-pulse" id="estimateResult">KSh 2,500,000</div>
+                            <p class="text-[11px] text-gray-500 mt-2" id="termDetailLabel">Complete title transfer on full delivery</p>
+                        </div>
+
+                        <!-- WhatsApp Redirection CTA -->
+                        <a href="https://wa.me/254759500240" id="sendCalculatorSummary" target="_blank" class="w-full bg-brand-500 hover:bg-brand-600 text-white font-extrabold py-4 rounded-xl text-center transition-all duration-300 flex items-center justify-center gap-2 shadow-lg shadow-brand-500/10 text-sm">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Reserve Matching Sourced Units</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- VIP Lead Sourcing & Rewards Center Section -->
+    <section id="referral" class="py-20 bg-gradient-to-b from-dark-950 to-dark-900 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-brand-900/30 via-dark-850 to-brand-900/30 border border-brand-500/20 rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+                <div class="absolute -right-16 -top-16 w-36 h-36 bg-brand-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+                    <div class="lg:col-span-8 space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-500 text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-gift"></i>
+                            <span>VIP Girard Settle Program</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+                            Refer a Buyer. Secure Up to <span class="text-brand-500">KSh 20,000</span> Fast Reward!
+                        </h2>
+                        <p class="text-gray-300 text-sm sm:text-base leading-relaxed max-w-2xl">
+                            Our auto solutions are driven by relationships rather than expensive media billboards. Send a friend, relative, or associate to buy a vehicle from Blessed Keys Motors, and we will wire up to KSh 20,000 directly via M-Pesa immediately on title settlement.
+                        </p>
+                        
+                        <div class="flex flex-wrap gap-4 pt-2 text-[11px] sm:text-xs font-bold text-gray-400">
+                            <div class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-brand-500"></i> No upper lead count limit</div>
+                            <div class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-brand-500"></i> Dispatched instantly to M-Pesa</div>
+                            <div class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-brand-500"></i> Valid on any stock vehicle</div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-4 text-center lg:text-right">
+                        <a href="#referral-form-anchor" class="inline-block w-full sm:w-auto bg-white hover:bg-gray-100 text-dark-950 font-extrabold px-8 py-4 rounded-xl text-center transition-all duration-300 shadow-xl text-sm hover:-translate-y-0.5">
+                            Submit a Lead Online
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secure Fast Callback Section -->
+    <section id="callback" class="py-16 bg-dark-900/40 border-t border-b border-gray-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            <span class="text-xs text-brand-500 font-extrabold uppercase tracking-widest block">No-Delay Sourcing Hotline</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Can't Find Your Dream Vehicle? Request a Callback</h2>
+            <p class="text-gray-400 text-xs sm:text-sm max-w-xl mx-auto">
+                We possess access to deep local auction platforms and direct international importing channels. Tell us what you want and a senior consultant will call you back within 15 minutes.
+            </p>
+            
+            <form onsubmit="handleQuickCallbackSubmit(event)" class="bg-dark-900 border border-gray-800 p-6 rounded-2xl max-w-xl mx-auto space-y-4 shadow-xl">
+                <!-- Web3Forms Hidden Values -->
+                <input type="hidden" name="access_key" value="155f8e8b-070d-441e-a846-232ddf6d0650">
+                <input type="hidden" name="subject" value="Blessed Keys Callback Request">
+                <input type="hidden" name="from_name" value="Blessed Keys Motors Portal">
+                
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <input type="text" id="cbName" name="name" required class="bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="Your Full Name">
+                    <input type="tel" id="cbPhone" name="phone" required class="bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="Your Mobile Number (e.g. +254)">
+                </div>
+                <div class="space-y-1.5 text-left">
+                    <label class="text-[10px] text-gray-500 font-bold uppercase tracking-wide px-1">What car model are you searching for?</label>
+                    <input type="text" id="cbVehicle" name="desired_vehicle" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="e.g. Toyota Prado TX 2018 or Mazda CX-5">
+                </div>
+                
+                <button type="submit" class="w-full bg-brand-500 hover:bg-brand-600 text-white font-extrabold py-3.5 rounded-xl text-center transition-all duration-300 flex items-center justify-center gap-2 text-xs uppercase tracking-wider">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>Connect Me to Sourcing Agent</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Payments Settlement Channels Segment -->
+    <section class="py-16 bg-dark-950 text-center">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Safe, Secure & Instant Local Settlement</h2>
+            <p class="text-gray-400 text-xs sm:text-sm max-w-xl mx-auto leading-relaxed">
+                Blessed Keys Motors is fully registered and integrated with secure retail transaction terminals in Kenya. Execute rapid downpayments securely.
+            </p>
+            
+            <div class="inline-flex flex-wrap gap-6 items-center justify-center pt-4">
+                <!-- Mpesa Verified Terminal Box -->
+                <div class="bg-dark-900 border border-gray-800 rounded-2xl p-6 flex flex-col items-center gap-2 w-72 shadow-xl">
+                    <span class="text-xs font-black text-[#25D366] uppercase tracking-widest block">Lipa Na M-Pesa</span>
+                    <div class="text-3xl font-black text-white">3045973</div>
+                    <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Official Buy Goods Till Number</span>
+                </div>
+                
+                <!-- Commercial Bank Box -->
+                <div class="bg-dark-900 border border-gray-800 rounded-2xl p-6 flex flex-col items-center gap-2 w-72 shadow-xl">
+                    <span class="text-xs font-black text-brand-500 uppercase tracking-widest block">Bank Draft</span>
+                    <div class="text-lg font-black text-white">Blessed Keys Motors</div>
+                    <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Authorized Commercial Bank</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Multi-Channel Communication Portal -->
+    <section id="contact" class="py-20 bg-dark-900/60 border-t border-gray-900">
+        <div id="referral-form-anchor" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12">
+                
+                <!-- Block 1: Dealership Address & Hours -->
+                <div class="lg:col-span-5 space-y-6">
+                    <h2 class="text-3xl font-extrabold text-white tracking-tight">Connect with Blessed Keys Motors</h2>
+                    <p class="text-gray-400 leading-relaxed text-sm sm:text-base">
+                        Arrange showroom inspect walk-ins, list trade-in details, or submit specialized vehicle sourcing specifications. Our hotline operates 24/7.
+                    </p>
+                    
+                    <div class="space-y-4 pt-4">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-brand-500/10 text-brand-500 p-3 rounded-lg border border-brand-500/20 text-lg">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="text-[10px] text-gray-500 block uppercase font-bold tracking-wider">Direct Hotline & WhatsApp</span>
+                                <a href="https://wa.me/254759500240" target="_blank" class="text-lg font-bold text-white hover:text-brand-500 transition-colors">+254 759 500 240</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="bg-brand-500/10 text-brand-500 p-3 rounded-lg border border-brand-500/20 text-lg">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span class="text-[10px] text-gray-500 block uppercase font-bold tracking-wider">Corporate Inbox</span>
+                                <a href="mailto:blessedkeysmotors@gmail.com" class="text-base sm:text-lg font-bold text-white hover:text-brand-500 transition-colors">blessedkeysmotors@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="bg-brand-500/10 text-brand-500 p-3 rounded-lg border border-brand-500/20 text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span class="text-[10px] text-gray-500 block uppercase font-bold tracking-wider">Office & Sourcing Yard</span>
+                                <span class="text-sm sm:text-base font-bold text-white block">Mombasa Road, Nairobi, Kenya</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 2: Interactive Dynamic Forms Tab Container -->
+                <div class="lg:col-span-7">
+                    <div class="bg-gradient-to-tr from-dark-900 to-dark-800 p-8 rounded-3xl border border-gray-800/80 shadow-2xl space-y-6">
+                        
+                        <!-- Form Tabs -->
+                        <div class="flex border-b border-gray-800 pb-2 gap-4">
+                            <button onclick="switchTab('direct-inquiry')" id="tab-btn-direct-inquiry" class="tab-btn active text-brand-500 border-b-2 border-brand-500 pb-2 text-xs sm:text-sm font-extrabold uppercase tracking-wider">
+                                General Inquiry
+                            </button>
+                            <button onclick="switchTab('refer-friend')" id="tab-btn-refer-friend" class="tab-btn text-gray-400 pb-2 text-xs sm:text-sm font-extrabold uppercase tracking-wider">
+                                VIP Referral submission
+                            </button>
+                        </div>
+
+                        <!-- TAB A: Direct Message Form -->
+                        <form id="contact-form" onsubmit="handleContactSubmit(event)" class="tab-content space-y-4">
+                            <!-- Web3Forms Config Parameters -->
+                            <input type="hidden" name="access_key" value="155f8e8b-070d-441e-a846-232ddf6d0650">
+                            <input type="hidden" name="subject" value="Blessed Keys Website Direct Inquiry">
+                            <input type="hidden" name="from_name" value="Blessed Keys Motors Showroom Portal">
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div class="space-y-1.5">
+                                    <label class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">Your Full Name</label>
+                                    <input type="text" name="name" id="contactName" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="John Doe">
+                                </div>
+                                <div class="space-y-1.5">
+                                    <label class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">Email Address</label>
+                                    <input type="email" name="email" id="contactEmail" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="john@example.com">
+                                </div>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <label class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">Phone/WhatsApp Line</label>
+                                <input type="tel" id="contactPhone" name="phone" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="e.g. +254 7...">
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <label class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">Your Message / Sourcing Specs</label>
+                                <textarea name="message" id="contactMsg" rows="4" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="Detail any specifications, model preferences, years, budget, or trade-in metrics..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-500 hover:bg-brand-600 text-white font-extrabold py-4 rounded-xl text-center transition-all duration-300 flex items-center justify-center gap-2 text-xs uppercase tracking-wider">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Submit Sourcing Request</span>
+                            </button>
+                        </form>
+
+                        <!-- TAB B: Refer a Friend Settle Form -->
+                        <form id="referral-form" onsubmit="handleReferralSubmit(event)" class="tab-content hidden space-y-4">
+                            <!-- Web3Forms Config Parameters -->
+                            <input type="hidden" name="access_key" value="155f8e8b-070d-441e-a846-232ddf6d0650">
+                            <input type="hidden" name="subject" value="Blessed Keys VIP Referral Submission">
+                            <input type="hidden" name="from_name" value="Blessed Keys Motors VIP Program">
+
+                            <div class="bg-brand-500/10 p-4 rounded-xl border border-brand-500/20 text-[11px] sm:text-xs text-brand-500 font-semibold mb-2">
+                                <i class="fa-solid fa-gift mr-1 animate-bounce"></i> Fill out both details below to submit a qualified buyer and register for your KSh 20,000 commission!
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div class="space-y-1.5">
+                                    <label class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">My Name (Referrer)</label>
+                                    <input type="text" name="referrer_name" id="refMyName" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="e.g. Nimrod Nim">
+                                </div>
+                                <div class="space-y-1.5">
+                                    <label class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">My WhatsApp/Phone (For M-Pesa)</label>
+                                    <input type="tel" name="referrer_phone" id="refMyPhone" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="For reward transfer">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div class="space-y-1.5">
+                                    <label class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">Buyer's Name (Prospect)</label>
+                                    <input type="text" name="prospect_name" id="refBuyerName" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="Buyer's Full Name">
+                                </div>
+                                <div class="space-y-1.5">
+                                    <label class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">Buyer's WhatsApp/Phone Number</label>
+                                    <input type="tel" name="prospect_phone" id="refBuyerPhone" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="Prospect contact details">
+                                </div>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <label class="text-[10px] text-gray-400 font-bold uppercase tracking-wide">What model/budget is the buyer looking for?</label>
+                                <textarea name="message" id="refDetails" rows="3" required class="w-full bg-dark-950 border border-gray-800 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="e.g. Budget KSh 3.5M, interested in a clean import Mazda CX-5 or Prado..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-500 hover:bg-brand-600 text-white font-extrabold py-4 rounded-xl text-center transition-all duration-300 flex items-center justify-center gap-2 text-xs uppercase tracking-wider">
+                                <i class="fa-solid fa-award"></i>
+                                <span>Register VIP Referral Lead</span>
+                            </button>
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Sourcing Footer -->
+    <footer class="bg-dark-950 border-t border-gray-900 py-12 text-gray-500 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-500/10 p-2 rounded-xl border border-brand-500/10">
+                        <i class="fa-solid fa-key text-brand-500 text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="text-white font-black tracking-tight block">BLESSED KEYS MOTORS</span>
+                        <span class="text-[10px] text-gray-500 font-bold tracking-widest uppercase block -mt-1">&copy; 2026. All rights reserved. Sourced & Delivered with Integrity.</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-6 text-xs font-semibold justify-center">
+                    <a href="#about" class="hover:text-brand-500 transition-colors">Pillars</a>
+                    <a href="#showroom" class="hover:text-brand-500 transition-colors">Active Gallery</a>
+                    <a href="#calculator" class="hover:text-brand-500 transition-colors">Affordability Explorer</a>
+                    <a href="mailto:blessedkeysmotors@gmail.com" class="hover:text-brand-500 transition-colors">Support Email</a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Lead Capture Bubble System (Floating Bottom Right) -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3 font-sans">
+        
+        <!-- Multi-Channel Hub Drawer (Initially hidden) -->
+        <div id="lead-hub-drawer" class="hidden flex-col items-end gap-2 bg-dark-900/95 backdrop-blur-md border border-gray-800 p-4 rounded-2xl shadow-2xl max-w-xs transition-all duration-300 mb-2">
+            <div class="border-b border-gray-850 pb-2 mb-2">
+                <p class="text-xs font-black text-white uppercase tracking-wider">Blessed Keys Hub</p>
+                <p class="text-[10px] text-gray-500">Fast action direct channels</p>
+            </div>
+            
+            <!-- Quick Callback request launch -->
+            <a href="#callback" onclick="toggleLeadHub()" class="w-full flex items-center justify-between text-[11px] font-bold text-gray-300 hover:text-white bg-dark-950 hover:bg-dark-850 p-2.5 rounded-xl border border-gray-800 transition-all">
+                <span>Request 15-Min Callback</span>
+                <i class="fa-solid fa-phone-volume text-brand-500"></i>
+            </a>
+
+            <!-- Directly dial hotline -->
+            <a href="tel:+254759500240" class="w-full flex items-center justify-between text-[11px] font-bold text-gray-300 hover:text-white bg-dark-950 hover:bg-dark-850 p-2.5 rounded-xl border border-gray-800 transition-all">
+                <span>Dial Direct Hotline</span>
+                <i class="fa-solid fa-headset text-brand-500"></i>
+            </a>
+
+            <!-- Direct chat sales -->
+            <a href="https://wa.me/254759500240?text=Hi%20Blessed%20Keys%20Motors,%20I%20am%20exploring%20sourcing%20options%20via%20your%20quick%20hub.%20Please%20guide%20me." target="_blank" class="w-full flex items-center justify-between text-[11px] font-bold text-gray-300 hover:text-white bg-dark-950 hover:bg-dark-850 p-2.5 rounded-xl border border-gray-800 transition-all">
+                <span>Start WhatsApp Chat</span>
+                <i class="fa-brands fa-whatsapp text-emerald-500"></i>
+            </a>
+
+            <!-- Quick Mpesa info reveal -->
+            <div onclick="showToast('M-Pesa Buy Goods Till: 3045973', true)" class="w-full cursor-pointer flex items-center justify-between text-[11px] font-bold text-gray-300 hover:text-white bg-dark-950 hover:bg-dark-850 p-2.5 rounded-xl border border-gray-800 transition-all">
+                <span>Show Pay Goods Till</span>
+                <i class="fa-solid fa-money-bill-wave text-emerald-500"></i>
+            </div>
+        </div>
+
+        <!-- The Main Interactive Trigger Bubble Button -->
+        <button onclick="toggleLeadHub()" id="lead-hub-trigger" class="bg-brand-500 hover:bg-brand-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-all hover:scale-105 border-2 border-brand-100/10 focus:outline-none pulse-glow" aria-label="Open communication options hub">
+            <i class="fa-solid fa-comment-dots text-2xl animate-pulse" id="hub-trigger-icon"></i>
+        </button>
+    </div>
+
+    <!-- Exit Intent Sourcing Overlay Modal -->
+    <div id="exit-modal" class="fixed inset-0 bg-dark-950/90 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-gradient-to-b from-dark-900 to-dark-800 border border-gray-800 rounded-3xl p-8 max-w-lg w-full relative shadow-2xl space-y-5">
+            <button onclick="closeExitModal()" class="absolute top-4 right-4 text-gray-500 hover:text-white transition-colors p-1" aria-label="Close Dialog">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+
+            <div class="text-center space-y-2">
+                <div class="bg-brand-500/15 w-12 h-12 rounded-full flex items-center justify-center text-brand-500 text-xl mx-auto border border-brand-500/20">
+                    <i class="fa-solid fa-magnifying-glass-location"></i>
+                </div>
+                <h3 class="text-xl sm:text-2xl font-black text-white">Can't Find What You Desire?</h3>
+                <p class="text-gray-400 text-xs sm:text-sm">
+                    Don't settle for less. We hold direct shipping channels to source custom units from Japan, the UK, and beyond. Register your custom specs below!
+                </p>
+            </div>
+
+            <!-- Modal Forms targeting Web3Forms -->
+            <form onsubmit="handleExitSourcingSubmit(event)" class="space-y-4">
+                <input type="hidden" name="access_key" value="155f8e8b-070d-441e-a846-232ddf6d0650">
+                <input type="hidden" name="subject" value="Blessed Keys Custom Sourcing Order">
+                <input type="hidden" name="from_name" value="Blessed Keys Sourcing Settle Tool">
+
+                <div class="space-y-1">
+                    <label class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">My Sourcing Spec Model</label>
+                    <input type="text" name="custom_spec_model" id="exitModel" required class="w-full bg-dark-950 border border-gray-850 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="e.g. Mazda CX-5 GT Pearl, 2018, Sunroof">
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="space-y-1">
+                        <label class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">My Phone (WhatsApp)</label>
+                        <input type="tel" name="phone" id="exitPhone" required class="w-full bg-dark-950 border border-gray-850 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="e.g. +254">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[10px] text-gray-500 font-bold uppercase tracking-wider">Target Budget</label>
+                        <input type="text" name="budget" id="exitBudget" required class="w-full bg-dark-950 border border-gray-850 rounded-xl px-4 py-3 text-sm text-gray-300 focus:outline-none focus:border-brand-500" placeholder="e.g. KSh 2.8M max">
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full bg-brand-500 hover:bg-brand-600 text-white font-extrabold py-3.5 rounded-xl text-center transition-all duration-300 flex items-center justify-center gap-2 text-xs uppercase tracking-wider">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>Request Direct Import Sourcing</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Custom Engine Logic Script -->
+    <script>
+        // Mobile Navigation Drawer Toggle Handler
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile drawer when clicking a destination anchor
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Floating Action Hub Toggle Handler
+        function toggleLeadHub() {
+            const drawer = document.getElementById('lead-hub-drawer');
+            const icon = document.getElementById('hub-trigger-icon');
+            drawer.classList.toggle('hidden');
+            
+            if (drawer.classList.contains('hidden')) {
+                icon.className = "fa-solid fa-comment-dots text-2xl animate-pulse";
+            } else {
+                icon.className = "fa-solid fa-xmark text-2xl";
+            }
+        }
+
+        // Showroom Visual Filter Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const vehicleCards = document.querySelectorAll('.vehicle-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active classes from other navigation filters
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-brand-500', 'text-white');
+                    b.classList.add('bg-dark-800', 'text-gray-300', 'border-gray-750');
+                });
+                
+                // Active configuration
+                btn.classList.add('bg-brand-500', 'text-white');
+                btn.classList.remove('bg-dark-800', 'text-gray-300', 'border-gray-750');
+
+                const filterVal = btn.getAttribute('data-filter');
+
+                vehicleCards.forEach(card => {
+                    if (filterVal === 'all' || card.getAttribute('data-category') === filterVal) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Dynamic Sourcing Affordability Calculator Engine
+        const carPriceRange = document.getElementById('carPriceRange');
+        const budgetValLabel = document.getElementById('budgetVal');
+        
+        const payModeCash = document.getElementById('payModeCash');
+        const payModeInstall = document.getElementById('payModeInstall');
+        const installmentContainer = document.getElementById('installmentContainer');
+        
+        const depositRange = document.getElementById('depositRange');
+        const depositValLabel = document.getElementById('depositVal');
+        const maxDepositText = document.getElementById('maxDepositText');
+        const installmentMonths = document.getElementById('installmentMonths');
+        
+        const tierBadge = document.getElementById('tierBadge');
+        const calcSummaryLabel = document.getElementById('calcSummaryLabel');
+        const estimateResult = document.getElementById('estimateResult');
+        const termDetailLabel = document.getElementById('termDetailLabel');
+        const sendCalculatorSummary = document.getElementById('sendCalculatorSummary');
+
+        let selectedPayMode = 'cash'; // 'cash' or 'installments'
+
+        function formatCurrency(number) {
+            return "KSh " + number.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+        }
+
+        function runCalculations() {
+            const price = parseInt(carPriceRange.value);
+            budgetValLabel.textContent = formatCurrency(price);
+
+            // Dynamically assign categorical indicators based on price bounds
+            if (price < 1500000) {
+                tierBadge.textContent = "High-Efficiency Economy";
+                tierBadge.className = "inline-block bg-emerald-500/10 text-emerald-400 font-extrabold text-[10px] px-3 py-1 rounded-full uppercase tracking-wider";
+            } else if (price >= 1500000 && price < 3500000) {
+                tierBadge.textContent = "Mid-Range Crossover / Daily Executive";
+                tierBadge.className = "inline-block bg-brand-500/10 text-brand-500 font-extrabold text-[10px] px-3 py-1 rounded-full uppercase tracking-wider";
+            } else {
+                tierBadge.textContent = "Premium Adventure SUV / Elite Luxury";
+                tierBadge.className = "inline-block bg-purple-500/10 text-purple-400 font-extrabold text-[10px] px-3 py-1 rounded-full uppercase tracking-wider";
+            }
+
+            if (selectedPayMode === 'cash') {
+                installmentContainer.classList.add('hidden');
+                
+                calcSummaryLabel.textContent = "Estimated Outright Cash Value";
+                estimateResult.textContent = formatCurrency(price);
+                termDetailLabel.textContent = "Full immediate ownership transfer on delivery";
+                
+                // Formulate target pre-filled WhatsApp routing parameters
+                const message = `Hi Blessed Keys Motors, I mapped my budget using your Affordability Tool. I am looking for a [${tierBadge.textContent}] vehicle category with an outright cash budget of approximately ${formatCurrency(price)}. Please share matching units.`;
+                sendCalculatorSummary.href = `https://wa.me/254759500240?text=${encodeURIComponent(message)}`;
+            } else {
+                installmentContainer.classList.remove('hidden');
+
+                // Establish constraints for Deposit (Min: 300K, Max: 75% of vehicle price)
+                const maxDeposit = Math.floor(price * 0.75);
+                depositRange.max = maxDeposit;
+                maxDepositText.textContent = `Max: ${formatCurrency(maxDeposit)}`;
+
+                // Handle dynamic threshold bounding
+                let currentDeposit = parseInt(depositRange.value);
+                if (currentDeposit > maxDeposit) {
+                    currentDeposit = maxDeposit;
+                    depositRange.value = maxDeposit;
+                }
+                if (currentDeposit < 300000) {
+                    currentDeposit = 300000;
+                    depositRange.value = 300000;
+                }
+
+                depositValLabel.textContent = formatCurrency(currentDeposit);
+
+                // Math execution for simple installments split
+                const unpaidBalance = price - currentDeposit;
+                const months = parseInt(installmentMonths.value);
+                const estimatedMonthly = Math.floor(unpaidBalance / months);
+
+                calcSummaryLabel.textContent = "Estimated Monthly Installment";
+                estimateResult.textContent = `${formatCurrency(estimatedMonthly)} / Month`;
+                termDetailLabel.textContent = `Payment term: ${months} Months | Deposit Downpayment: ${formatCurrency(currentDeposit)}`;
+
+                // Configure dynamic parameters for WhatsApp referral integration
+                const message = `Hi Blessed Keys Motors, I mapped my custom payment setup: I want to source a [${tierBadge.textContent}] priced around ${formatCurrency(price)}. My plan is to place an initial downpayment of ${formatCurrency(currentDeposit)} and settle the remainder over a ${months}-month term. Please share relevant options.`;
+                sendCalculatorSummary.href = `https://wa.me/254759500240?text=${encodeURIComponent(message)}`;
+            }
+        }
+
+        // Acquisition Toggle Event Listeners
+        payModeCash.addEventListener('click', () => {
+            selectedPayMode = 'cash';
+            payModeCash.className = "pay-mode-btn bg-brand-500 text-white font-bold py-3 px-4 rounded-xl border border-brand-500 text-xs sm:text-sm transition-all duration-300";
+            payModeInstall.className = "pay-mode-btn bg-dark-950 hover:bg-dark-900 text-gray-300 font-bold py-3 px-4 rounded-xl border border-gray-800/80 hover:border-gray-750 text-xs sm:text-sm transition-all duration-300";
+            runCalculations();
+        });
+
+        payModeInstall.addEventListener('click', () => {
+            selectedPayMode = 'installments';
+            payModeInstall.className = "pay-mode-btn bg-brand-500 text-white font-bold py-3 px-4 rounded-xl border border-brand-500 text-xs sm:text-sm transition-all duration-300";
+            payModeCash.className = "pay-mode-btn bg-dark-950 hover:bg-dark-900 text-gray-300 font-bold py-3 px-4 rounded-xl border border-gray-800/80 hover:border-gray-750 text-xs sm:text-sm transition-all duration-300";
+            runCalculations();
+        });
+
+        carPriceRange.addEventListener('input', runCalculations);
+        depositRange.addEventListener('input', runCalculations);
+        installmentMonths.addEventListener('change', runCalculations);
+
+        // Run primary math evaluation cycle on startup
+        runCalculations();
+
+        // Forms Tab Navigation Swapping Engine
+        function switchTab(tabId) {
+            // Find both form instances
+            const directInquiryForm = document.getElementById('contact-form');
+            const referFriendForm = document.getElementById('referral-form');
+            
+            // Find tab buttons
+            const btnDirect = document.getElementById('tab-btn-direct-inquiry');
+            const btnRefer = document.getElementById('tab-btn-refer-friend');
+
+            if (tabId === 'direct-inquiry') {
+                directInquiryForm.classList.remove('hidden');
+                referFriendForm.classList.add('hidden');
+                
+                btnDirect.classList.add('active', 'text-brand-500', 'border-b-2', 'border-brand-500');
+                btnDirect.classList.remove('text-gray-400');
+                
+                btnRefer.classList.remove('active', 'text-brand-500', 'border-b-2', 'border-brand-500');
+                btnRefer.classList.add('text-gray-400');
+            } else {
+                directInquiryForm.classList.add('hidden');
+                referFriendForm.classList.remove('hidden');
+                
+                btnRefer.classList.add('active', 'text-brand-500', 'border-b-2', 'border-brand-500');
+                btnRefer.classList.remove('text-gray-400');
+                
+                btnDirect.classList.remove('active', 'text-brand-500', 'border-b-2', 'border-brand-500');
+                btnDirect.classList.add('text-gray-400');
+            }
+        }
+
+        // Direct Clipboard Spec Share Mechanic
+        function shareVehicle(carName, price, mileage) {
+            const shareText = `Check out this premium unit at Blessed Keys Motors:\n🚗 Vehicle: ${carName}\n💰 Price: ${price}\n🛣️ Mileage: ${mileage}\n📞 Sourced and Certified! Contact +254 759 500 240 or email blessedkeysmotors@gmail.com for viewings.`;
+            
+            // Re-usable iframe clipboard backup fallback execution
+            const dummyTextArea = document.createElement("textarea");
+            document.body.appendChild(dummyTextArea);
+            dummyTextArea.value = shareText;
+            dummyTextArea.select();
+            document.execCommand("copy");
+            document.body.removeChild(dummyTextArea);
+
+            showToast(`Shared specs for ${carName} copied directly to clipboard!`, true);
+        }
+
+        // Custom Premium Interactive Toast Notification Handler
+        function showToast(message, isSuccess = true) {
+            const toast = document.createElement('div');
+            toast.className = `fixed bottom-24 right-6 z-50 flex items-center gap-3 px-6 py-4 rounded-2xl border shadow-2xl transition-all duration-300 transform translate-y-10 opacity-0 ${
+                isSuccess 
+                    ? 'bg-emerald-950/95 border-brand-500 text-brand-100' 
+                    : 'bg-red-950/95 border-red-500 text-red-100'
+            }`;
+            toast.innerHTML = `
+                <i class="fa-solid ${isSuccess ? 'fa-circle-check text-brand-500' : 'fa-circle-exclamation text-red-500'} text-xl animate-pulse"></i>
+                <div>
+                    <p class="font-bold text-xs sm:text-sm text-white">${isSuccess ? 'System Success Notification' : 'Attention Alert'}</p>
+                    <p class="text-[11px] text-gray-400 mt-0.5">${message}</p>
+                </div>
+            `;
+            document.body.appendChild(toast);
+            
+            // Animate In
+            setTimeout(() => {
+                toast.classList.remove('translate-y-10', 'opacity-0');
+            }, 100);
+            
+            // Animate Out & Self Destruct
+            setTimeout(() => {
+                toast.classList.add('translate-y-10', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 5500);
+        }
+
+        // Re-usable AJAX Web3Forms Direct Mail Dispatcher
+        async function submitFormViaAjax(formElement, loadingMsg, successMsg) {
+            const submitBtn = formElement.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn.innerHTML;
+            
+            // Enter loading state visual
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<i class="fa-solid fa-spinner animate-spin"></i> <span>${loadingMsg}</span>`;
+
+            const formData = new FormData(formElement);
+            const objectData = Object.fromEntries(formData);
+            const jsonData = JSON.stringify(objectData);
+
+            try {
+                const response = await fetch("https://api.web3forms.com/submit", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Accept": "application/json"
+                    },
+                    body: jsonData
+                });
+                
+                const result = await response.json();
+                
+                // Reset button visual state
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnText;
+
+                if (result.success) {
+                    showToast(successMsg, true);
+                    formElement.reset();
+                    return true;
+                } else {
+                    console.error("Web3Forms Response Error: ", result);
+                    showToast("Email submission error. Initializing secure direct messaging backup...", false);
+                    return false;
+                }
+            } catch (error) {
+                console.error("AJAX Fetch Connection Exception: ", error);
+                // Reset button visual state
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnText;
+                showToast("Network congestion. Settle backup link launch initiated...", false);
+                return false;
+            }
+        }
+
+        // SUBMISSION 1: Direct Contact Form Submission Tab
+        async function handleContactSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            
+            const name = document.getElementById('contactName').value;
+            const phone = document.getElementById('contactPhone').value;
+            const msg = document.getElementById('contactMsg').value;
+
+            // Send silent high-security email dispatch via Web3Forms API
+            const sent = await submitFormViaAjax(
+                form, 
+                "Verifying & Dispatching Email...", 
+                "Direct lead logged to blessedkeysmotors@gmail.com!"
+            );
+
+            // Double Lead Safety fallback mechanism: Always formulate WhatsApp draft redirection
+            const whatsAppBody = `Hi Blessed Keys Motors,\nMy name is ${name} (${phone}).\nI want to source/inquire about a vehicle.\n\nSourcing specifications details:\n"${msg}"`;
+            
+            setTimeout(() => {
+                window.open(`https://wa.me/254759500240?text=${encodeURIComponent(whatsAppBody)}`, '_blank');
+            }, 1000);
+        }
+
+        // SUBMISSION 2: VIP Refer-A-Friend Commission Form Submission Tab
+        async function handleReferralSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+
+            const myName = document.getElementById('refMyName').value;
+            const myPhone = document.getElementById('refMyPhone').value;
+            const buyerName = document.getElementById('refBuyerName').value;
+            const buyerPhone = document.getElementById('refBuyerPhone').value;
+            const details = document.getElementById('refDetails').value;
+
+            // Submit lead details silently directly to Inbox
+            const sent = await submitFormViaAjax(
+                form, 
+                "Registering Commission Profile...", 
+                "Referral registered successfully! Standby for verification payment."
+            );
+
+            // Redirection WhatsApp fallback block
+            const whatsAppBody = `Hi Blessed Keys Motors,\nMy name is ${myName} (Referrer Phone: ${myPhone}). I want to log a VIP referral lead:\n\nProspect Name: ${buyerName}\nProspect Phone: ${buyerPhone}\nSourcing Interest: ${details}`;
+            
+            setTimeout(() => {
+                window.open(`https://wa.me/254759500240?text=${encodeURIComponent(whatsAppBody)}`, '_blank');
+            }, 1200);
+        }
+
+        // SUBMISSION 3: Quick 15-Min Callback Request Sourcing form
+        async function handleQuickCallbackSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+
+            const name = document.getElementById('cbName').value;
+            const phone = document.getElementById('cbPhone').value;
+            const vehicle = document.getElementById('cbVehicle').value;
+
+            const sent = await submitFormViaAjax(
+                form, 
+                "Scheduling Callback Settle...", 
+                "Callback scheduled! A sourcing agent is connecting shortly."
+            );
+
+            const whatsAppBody = `Hi Blessed Keys Motors,\nMy name is ${name} (${phone}). I would like to request an immediate 15-minute callback regarding a custom search for:\n"${vehicle}"`;
+            
+            setTimeout(() => {
+                window.open(`https://wa.me/254759500240?text=${encodeURIComponent(whatsAppBody)}`, '_blank');
+            }, 1000);
+        }
+
+        // SUBMISSION 4: Exit Intent / Sourcing Popup Modal Settle Form
+        async function handleExitSourcingSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+
+            const model = document.getElementById('exitModel').value;
+            const phone = document.getElementById('exitPhone').value;
+            const budget = document.getElementById('exitBudget').value;
+
+            const sent = await submitFormViaAjax(
+                form, 
+                "Logging Custom Import Order...", 
+                "Import requirements received! Sourcing profile is active."
+            );
+
+            const whatsAppBody = `Hi Blessed Keys Motors,\nI want to initiate a custom import request:\n🚙 Sourcing Model: ${model}\n📞 WhatsApp: ${phone}\n💰 Target Budget: ${budget}`;
+            
+            closeExitModal();
+            
+            setTimeout(() => {
+                window.open(`https://wa.me/254759500240?text=${encodeURIComponent(whatsAppBody)}`, '_blank');
+            }, 1000);
+        }
+
+        // Exit-Intent Mouse Movement Logic Trigger
+        let exitModalTriggered = false;
+        document.addEventListener("mouseleave", function(event) {
+            if (event.clientY < 0 && !exitModalTriggered) {
+                // User has exited page viewport bounds to close tab/navigate away
+                openExitModal();
+                exitModalTriggered = true;
+            }
+        });
+
+        function openExitModal() {
+            document.getElementById('exit-modal').classList.remove('hidden');
+        }
+
+        function closeExitModal() {
+            document.getElementById('exit-modal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
